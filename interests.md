@@ -12,9 +12,8 @@ Besides studying computer science, I have several hobbies that I enjoy exploring
 
 One of my favorite hobbies is playing rhythm games, especially **maimai**. 
 UCSD's DRGC(Dance and Rhythm Game Club) is a great community with our beloved club president Miles as one of the CSE29 TAs this Quarter.
-I enjoy the combination of music, coordination, rhythm, and improving my skills over time.
 
-![maimai arcade machine](![maimai arcade machine](./DRGC Maimai Competition.jpg))
+![DRGC Maimai Competition](./DRGC%20Maimai%20Competition.jpg)
 
 What I enjoy:
 
