@@ -14,9 +14,7 @@ One of my favorite hobbies is playing rhythm games, especially **maimai**.
 UCSD's DRGC(Dance and Rhythm Game Club) is a great community with our beloved club president Miles as one of the CSE29 TAs this Quarter.
 I enjoy the combination of music, coordination, rhythm, and improving my skills over time.
 
-![maimai arcade machine](https://commons.wikimedia.org/wiki/Special:FilePath/Maimai_arcade.jpg)
-
-*Photo by [Fumikas Sagisavas](https://commons.wikimedia.org/wiki/File:Maimai_arcade.jpg), CC0 1.0.*
+![maimai arcade machine](![maimai arcade machine](./DRGC Maimai Competition.jpg))
 
 What I enjoy:
 
